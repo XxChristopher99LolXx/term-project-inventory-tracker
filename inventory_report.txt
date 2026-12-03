@@ -1,0 +1,13 @@
+CAMPUS STORE INVENTORY REPORT
+============================================================================
+Code       Name                              Price   Stock    Sold Status      
+----------------------------------------------------------------------------
+PEN10      Blue Ballpoint Pen                $1.50      25      10 OK          
+NB20       Notebook, College Ruled           $3.75       4      15 LOW STOCK   
+CALC30     Scientific Calculator            $14.99       8       3 OK          
+BIND40     Binder, 3-Ring 2-Inch             $5.25       0      12 LOW STOCK   
+HL50       Highlighter Pack                  $4.50      14       6 OK          
+----------------------------------------------------------------------------
+Total Products:       5
+Total Units in Stock: 51
+Total Sales Revenue:  $206.22
